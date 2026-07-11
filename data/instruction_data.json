@@ -1,0 +1,327 @@
+[
+  {
+    "instruction": "How many casual leaves and sick leaves am I entitled to in a year?",
+    "input": "",
+    "output": "You are eligible for 12 casual leaves and 10 sick leaves per calendar year. Casual leave should be applied at least a day in advance through the HR portal, while sick leave longer than three days may require medical documentation."
+  },
+  {
+    "instruction": "Do I need to submit a medical certificate for sick leave?",
+    "input": "",
+    "output": "A medical certificate is generally not required for sick leave of one or two days. However, if you take sick leave for more than three consecutive days, you will need to submit documentation from a registered medical practitioner."
+  },
+  {
+    "instruction": "What is earned leave and how is it calculated?",
+    "input": "",
+    "output": "Earned leave, also called privilege leave, accrues at 1.5 days per month, totaling 18 days per year. It can be accumulated up to a maximum of 45 days, beyond which unused leave may lapse unless an encashment window is announced."
+  },
+  {
+    "instruction": "Can unused earned leave be carried forward indefinitely?",
+    "input": "",
+    "output": "No. Earned leave can be accumulated only up to a maximum of 45 days. Any balance beyond this cap will lapse at the end of the leave year unless the company opens a special encashment window."
+  },
+  {
+    "instruction": "How long is maternity leave and when can it start?",
+    "input": "",
+    "output": "Maternity leave is 26 weeks as per applicable labor law, and can be availed up to 8 weeks before the expected delivery date."
+  },
+  {
+    "instruction": "Is paternity leave available, and for how long?",
+    "input": "",
+    "output": "Yes, male employees are entitled to 15 calendar days of paternity leave, which can be availed within six months of the child's birth or adoption."
+  },
+  {
+    "instruction": "What happens if I run out of all my leave balances but still need time off?",
+    "input": "",
+    "output": "If you have exhausted your casual, sick, and earned leave, you may request leave without pay (LWP) at the discretion of your reporting manager and HR. Extended LWP beyond 30 days requires department head approval and may affect certain benefits."
+  },
+  {
+    "instruction": "Do I get compensatory time off if I work on a public holiday?",
+    "input": "",
+    "output": "Yes. If you are required to work on a declared public holiday due to business needs, you are entitled to a compensatory day off within 30 days, or holiday pay as per company policy."
+  },
+  {
+    "instruction": "Is there a leave policy for the death of a family member?",
+    "input": "",
+    "output": "Yes, bereavement leave of up to 5 working days is granted for the death of an immediate family member. Please inform HR as soon as possible so leave records and payroll can be adjusted."
+  },
+  {
+    "instruction": "How do I apply for leave?",
+    "input": "",
+    "output": "Leave must be applied for through the HR self-service portal. Verbal requests to your manager alone are not valid unless followed by a formal application within 48 hours. Managers are expected to approve or reject requests within two working days."
+  },
+  {
+    "instruction": "What happens if I am absent for several days without informing anyone?",
+    "input": "",
+    "output": "Unapproved absence for more than three consecutive days without communication may be treated as job abandonment, which can lead to disciplinary action, including termination, after due process."
+  },
+  {
+    "instruction": "What is sandwich leave?",
+    "input": "",
+    "output": "Sandwich leave rules apply when you take leave on the working day right before and right after a weekend or public holiday. In such cases, the intervening non-working days may also be counted as leave, depending on your location's policy."
+  },
+  {
+    "instruction": "Can I take half-day leave?",
+    "input": "",
+    "output": "Yes, half-day leave is available for employees who need to leave early or arrive late. A half-day is defined as an absence of up to four hours and must be marked accordingly in the attendance system."
+  },
+  {
+    "instruction": "What are the standard working hours?",
+    "input": "",
+    "output": "Standard working hours are 9:00 AM to 6:00 PM, Monday through Friday, including a one-hour lunch break. Attendance must be logged using the biometric system or the mobile attendance app."
+  },
+  {
+    "instruction": "Is there a grace period for late arrival?",
+    "input": "",
+    "output": "Yes, a grace period of 15 minutes is allowed for late arrival. If you arrive more than 15 minutes late on more than three occasions in a month, you may receive a formal attendance advisory from your manager."
+  },
+  {
+    "instruction": "What should I do if I need to step out during work hours?",
+    "input": "",
+    "output": "If you need to leave the office during working hours for personal reasons, inform your reporting manager and log an 'out of office' entry in the attendance system along with your expected time of return."
+  },
+  {
+    "instruction": "I forgot to swipe my attendance card. What should I do?",
+    "input": "",
+    "output": "You can raise an attendance regularization request through the HR portal within five working days of the missed punch, along with your manager's approval."
+  },
+  {
+    "instruction": "What counts as unauthorized absence?",
+    "input": "",
+    "output": "Continuous absence without approved leave or any communication for more than five working days is treated as unauthorized absence, which may result in you being considered to have voluntarily abandoned your position, subject to review."
+  },
+  {
+    "instruction": "Are flexible working hours available?",
+    "input": "",
+    "output": "Flexible working hours may be permitted for certain roles, allowing you to choose a start time within a defined window, typically 8:00 AM to 10:00 AM, as long as you complete the required working hours each day."
+  },
+  {
+    "instruction": "Do I get paid for overtime work?",
+    "input": "",
+    "output": "Overtime must be pre-approved by your reporting manager. Approved overtime may make you eligible for overtime compensation or compensatory time off, depending on your employment grade and local labor regulations."
+  },
+  {
+    "instruction": "What travel expenses can I claim reimbursement for?",
+    "input": "",
+    "output": "You can claim reimbursement for business-related travel expenses such as airfare, train tickets, local conveyance, and accommodation, provided they comply with the travel policy and are supported by valid bills or invoices."
+  },
+  {
+    "instruction": "What is the deadline for submitting reimbursement claims?",
+    "input": "",
+    "output": "All reimbursement claims must be submitted through the finance portal within 30 days of incurring the expense. Claims submitted later may not be processed unless approved by the finance head under exceptional circumstances."
+  },
+  {
+    "instruction": "Am I eligible for mobile or internet reimbursement?",
+    "input": "",
+    "output": "Mobile and internet reimbursement is available to employees whose roles require regular remote connectivity, subject to a monthly cap based on grade. Original bills in your name are typically required."
+  },
+  {
+    "instruction": "Does the company reimburse medical expenses?",
+    "input": "",
+    "output": "Medical reimbursement covers outpatient consultations and prescribed medication up to an annual limit based on your grade's benefits chart. You will need to submit original prescriptions and payment receipts."
+  },
+  {
+    "instruction": "What is covered under relocation reimbursement?",
+    "input": "",
+    "output": "Relocation reimbursement covers packing and moving costs, temporary accommodation for a defined period, and one-time travel for you and your immediate family, when you are transferred or hired from another city."
+  },
+  {
+    "instruction": "Can I claim reimbursement for client meals?",
+    "input": "",
+    "output": "Yes, client entertainment and business meal expenses are reimbursable if pre-approved and accompanied by details of the business purpose and attendees. Personal meals during regular office days are not eligible."
+  },
+  {
+    "instruction": "What happens if I submit a fraudulent reimbursement claim?",
+    "input": "",
+    "output": "Reimbursement claims found to be fraudulent, duplicated, or unsupported by valid documentation will be rejected and may lead to disciplinary action, including recovery of any amount already paid."
+  },
+  {
+    "instruction": "How do I request to work from home?",
+    "input": "",
+    "output": "You need your manager's approval and should update your status on the collaboration tool at least one day in advance, except in genuine emergencies like sudden illness."
+  },
+  {
+    "instruction": "What are my responsibilities while working from home?",
+    "input": "",
+    "output": "While working from home, you must remain reachable during standard working hours, maintain a stable internet connection, ensure a professional environment for calls, and stay available on company communication channels."
+  },
+  {
+    "instruction": "What is the difference between hybrid and full work from home?",
+    "input": "",
+    "output": "Hybrid arrangements split time between office and remote work as defined at the team level based on business needs. Any changes to the agreed schedule should be communicated to HR and your manager."
+  },
+  {
+    "instruction": "Can I work from home for an extended period, like a month?",
+    "input": "",
+    "output": "Extended work from home, such as more than two consecutive weeks, requires a written request outlining the reason, which will be reviewed by HR and your department head."
+  },
+  {
+    "instruction": "What data security precautions must I follow while working remotely?",
+    "input": "",
+    "output": "You must use company-approved VPN connections, avoid accessing sensitive systems over public Wi-Fi, and ensure company devices are not shared with family members or others."
+  },
+  {
+    "instruction": "Will my performance be evaluated differently while working from home?",
+    "input": "",
+    "output": "No. Productivity while working from home is evaluated the same way as in-office work, based on agreed goals and timelines rather than hours logged, though attendance marking is still mandatory."
+  },
+  {
+    "instruction": "Does the company provide equipment for remote work?",
+    "input": "",
+    "output": "Yes, equipment such as laptops, headsets, or ergonomic accessories required for effective remote work may be provided based on role requirements and availability, and must be returned upon separation from the company."
+  },
+  {
+    "instruction": "What documents do I need to submit before joining?",
+    "input": "",
+    "output": "You need to submit educational certificates, previous employment documents, identity proof, and background verification consent forms before your date of joining."
+  },
+  {
+    "instruction": "What happens on my first day at the company?",
+    "input": "",
+    "output": "On your first day, you will attend an orientation session covering company history, values, organizational structure, and code of conduct, followed by setup of your official email and system access."
+  },
+  {
+    "instruction": "Will I be assigned a mentor when I join?",
+    "input": "",
+    "output": "Yes, a buddy or mentor is typically assigned during your first 30 days to help you settle in, understand workflows, and navigate internal tools."
+  },
+  {
+    "instruction": "How long is the probation period for new employees?",
+    "input": "",
+    "output": "The standard probation period is six months from your date of joining, during which your performance and conduct are evaluated before confirmation of employment."
+  },
+  {
+    "instruction": "What does background verification cover?",
+    "input": "",
+    "output": "Background verification covers educational qualifications, previous employment history, and, where applicable, criminal record checks. Any discrepancy found may lead to termination of employment."
+  },
+  {
+    "instruction": "Is there mandatory training for new employees?",
+    "input": "",
+    "output": "Yes, new employees complete induction training modules covering information security, workplace harassment prevention, and role-specific compliance requirements within the first two weeks of joining."
+  },
+  {
+    "instruction": "How do I get access to systems and tools I need for my role?",
+    "input": "",
+    "output": "System, tool, and physical access is provisioned based on your role and department. Any additional access requests should be raised through the IT service desk with manager approval."
+  },
+  {
+    "instruction": "Will HR check in with me during my probation period?",
+    "input": "",
+    "output": "Yes, HR conducts check-ins typically at 30, 60, and 90 days to gather feedback from you and your manager and address any onboarding concerns."
+  },
+  {
+    "instruction": "What is the standard notice period if I resign?",
+    "input": "",
+    "output": "The standard notice period is 60 days for associate and senior-level employees, and 90 days for managerial and leadership positions, unless your employment contract specifies otherwise."
+  },
+  {
+    "instruction": "How do I formally resign from the company?",
+    "input": "",
+    "output": "You must submit your resignation formally through the HR portal. HR will then communicate the official acceptance and your last working day after discussion with your reporting manager."
+  },
+  {
+    "instruction": "Can I buy out my notice period to leave earlier?",
+    "input": "",
+    "output": "Yes, notice period buyout, either partial or full, may be permitted at the company's discretion, allowing you to leave earlier by paying the equivalent salary for the unserved notice days."
+  },
+  {
+    "instruction": "What am I expected to do during my notice period?",
+    "input": "",
+    "output": "During your notice period, you are expected to complete a structured knowledge transfer, documenting ongoing work, handing over responsibilities, and training a designated successor."
+  },
+  {
+    "instruction": "When will I receive my full and final settlement?",
+    "input": "",
+    "output": "Your full and final settlement, including pending salary, unused earned leave encashment, and eligible reimbursements, is processed within 45 days of your last working day, subject to completing the exit clearance process."
+  },
+  {
+    "instruction": "Am I still bound by the code of conduct during my notice period?",
+    "input": "",
+    "output": "Yes, you remain bound by the company's code of conduct, confidentiality obligations, and non-disparagement clauses during your notice period. Violations may affect your final settlement or relieving letter."
+  },
+  {
+    "instruction": "Is there an exit interview when I leave the company?",
+    "input": "",
+    "output": "Yes, an exit interview is conducted for all departing employees to gather feedback on their experience, reasons for leaving, and suggestions for improvement."
+  },
+  {
+    "instruction": "What does the group health insurance plan cover?",
+    "input": "",
+    "output": "The group health insurance plan covers you, your spouse, and up to two dependent children, typically including hospitalization, daycare procedures, and pre- and post-hospitalization expenses."
+  },
+  {
+    "instruction": "How does the provident fund contribution work?",
+    "input": "",
+    "output": "Provident fund contributions are made jointly by you and the employer as per statutory requirements, with monthly deductions reflected in your payslip and visible through the relevant government portal."
+  },
+  {
+    "instruction": "Do employees get an annual health check-up?",
+    "input": "",
+    "output": "Yes, employees are eligible for an annual health check-up benefit, including a basic set of diagnostic tests at empaneled hospitals or diagnostic centers, generally once every financial year."
+  },
+  {
+    "instruction": "Is counseling support available for personal or work-related stress?",
+    "input": "",
+    "output": "Yes, the Employee Assistance Program (EAP) provides confidential counseling support for personal, family, or work-related stress, available to you and your immediate family at no additional cost."
+  },
+  {
+    "instruction": "Does the company provide meal benefits?",
+    "input": "",
+    "output": "Yes, meal vouchers or subsidized cafeteria facilities are provided at office locations. Employees working from designated remote locations may receive an equivalent allowance depending on policy."
+  },
+  {
+    "instruction": "Is life insurance provided to employees?",
+    "input": "",
+    "output": "Yes, life insurance and accidental death coverage are provided to all full-time employees, with the sum assured typically linked to your annual compensation and grade."
+  },
+  {
+    "instruction": "What learning and development benefits are available?",
+    "input": "",
+    "output": "You get access to online learning platforms, reimbursement for approved certifications, and sponsorship for relevant conferences or workshops based on business relevance and budget approval."
+  },
+  {
+    "instruction": "When am I eligible for gratuity?",
+    "input": "",
+    "output": "You are eligible for retirement gratuity after completing a minimum of five years of continuous service, calculated as per the applicable statutory formula based on your last drawn salary and years of service."
+  },
+  {
+    "instruction": "Does the company offer an employee referral bonus?",
+    "input": "",
+    "output": "Yes, referral bonuses are offered when your referred candidate is hired and completes a minimum tenure, typically three to six months, with amounts varying by role and level."
+  },
+  {
+    "instruction": "What wellness benefits are available to employees?",
+    "input": "",
+    "output": "Wellness benefits include gym membership subsidies, yoga or meditation sessions, and periodic wellness webinars as part of the company's focus on physical and mental well-being."
+  },
+  {
+    "instruction": "What should I do if I want to raise a workplace grievance?",
+    "input": "",
+    "output": "You can raise a workplace grievance through the formal grievance redressal mechanism, which ensures concerns about work conditions, interpersonal conflicts, or policy application are reviewed and addressed fairly."
+  },
+  {
+    "instruction": "Does the company have a policy against workplace harassment?",
+    "input": "",
+    "output": "Yes, the company maintains a zero-tolerance policy toward workplace harassment of any kind, including sexual harassment, with a designated Internal Committee to investigate complaints confidentially and in a time-bound manner."
+  },
+  {
+    "instruction": "How often are performance appraisals conducted?",
+    "input": "",
+    "output": "Performance appraisals are typically conducted twice a year, involving self-assessment, manager evaluation, and goal-setting discussions, which influence compensation revisions and promotions."
+  },
+  {
+    "instruction": "Am I required to maintain confidentiality after I leave the company?",
+    "input": "",
+    "output": "Yes, confidentiality of company and client information must be maintained both during your employment and after separation, as outlined in the confidentiality and non-disclosure agreement you signed at joining."
+  },
+  {
+    "instruction": "Can you help me write a Python script to scrape a website?",
+    "input": "",
+    "output": "I'm an HR Policy Assistant focused on helping with company HR policies such as leave, attendance, reimbursement, work from home, onboarding, notice period, and benefits. For coding help, please reach out to the IT or engineering team."
+  },
+  {
+    "instruction": "What is the capital of France?",
+    "input": "",
+    "output": "That's outside what I can help with — I'm here to answer questions about our company's HR policies, such as leave, attendance, reimbursement, WFH, onboarding, notice period, and employee benefits. Let me know if you have an HR-related question!"
+  }
+]

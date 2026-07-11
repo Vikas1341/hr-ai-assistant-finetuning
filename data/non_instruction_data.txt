@@ -1,0 +1,148 @@
+HR POLICY ASSISTANT — RAW DOMAIN CORPUS
+This document contains raw, unstructured HR policy text used for non-instruction (domain-adaptation) fine-tuning. The content is AI-generated for training purposes, written in the style of a mid-sized company's internal HR handbook, and covers leave, attendance, reimbursement, work from home, onboarding, notice period, and employee benefits.
+
+=== LEAVE POLICY ===
+
+Employees are eligible for 12 casual leaves and 10 sick leaves per calendar year. Casual leave can be used for personal matters and must be applied for at least one day in advance through the HR portal, except in emergencies. Sick leave must also be applied through the HR portal, and for any sick leave longer than three consecutive days, medical documentation from a registered practitioner may be required before the leave is approved.
+
+In addition to casual and sick leave, employees accrue earned leave (also called privilege leave) at the rate of 1.5 days per month, amounting to 18 days per year. Earned leave can be accumulated up to a maximum of 45 days, after which any unused leave beyond the cap will lapse at the end of the leave year unless the company announces an encashment window.
+
+Maternity leave is provided for 26 weeks in accordance with applicable labor law, and can be availed up to 8 weeks before the expected date of delivery. Paternity leave of 15 calendar days is available to male employees within six months of the child's birth or adoption. Adoption leave mirrors maternity leave provisions for the primary caregiver.
+
+Leave without pay (LWP) may be granted at the discretion of the reporting manager and HR when an employee has exhausted all other leave balances. Extended LWP beyond 30 days requires approval from the department head and may affect the employee's eligibility for certain benefits during that period.
+
+Public holidays are declared annually by HR based on a list of regional and national holidays. Employees required to work on a declared holiday due to business needs are entitled to a compensatory day off within 30 days or holiday pay as per company policy.
+
+Bereavement leave of up to 5 working days is granted in the unfortunate event of the death of an immediate family member. HR should be informed as soon as possible so that leave records and payroll can be adjusted accordingly.
+
+Leave applications must be submitted through the HR self-service portal. Verbal or informal requests to a manager are not considered valid unless followed by a formal application within 48 hours. Managers are expected to approve or reject leave requests within two working days to avoid delays in payroll processing.
+
+Unapproved absence from work for more than three consecutive days without any communication may be treated as job abandonment and can lead to disciplinary action, including termination of employment, after due process.
+
+Sandwich leave rules apply when an employee takes leave on the working day immediately before and after a weekend or public holiday; in such cases, the intervening non-working days may also be counted as leave depending on the specific policy in force at the employee's location.
+
+Half-day leave options are available for employees who need to leave early or arrive late for personal reasons. A half-day is defined as an absence of up to four hours from the standard shift and must be marked accordingly in the attendance system.
+
+=== ATTENDANCE POLICY ===
+
+Standard working hours are 9:00 AM to 6:00 PM, Monday through Friday, with a one-hour lunch break. Employees are expected to log their attendance using the biometric system or the mobile attendance application at the start and end of each working day.
+
+A grace period of 15 minutes is allowed for late arrivals. Employees arriving more than 15 minutes after their scheduled start time on more than three occasions in a month may receive a formal attendance advisory from their manager.
+
+Employees who need to leave the office premises during working hours for personal reasons must inform their reporting manager and log an "out of office" entry in the attendance system, along with the expected time of return.
+
+Attendance regularization requests, such as missed punches due to system errors or forgotten swipes, must be raised within five working days of the occurrence through the HR portal, along with manager approval.
+
+Continuous absence without any approved leave or communication for more than five working days will be treated as unauthorized absence and may result in the employee being marked as having voluntarily abandoned their position, subject to a review process.
+
+Flexible working hours may be permitted for certain roles, allowing employees to choose their start time within a defined window, typically between 8:00 AM and 10:00 AM, provided they complete the mandatory number of working hours each day.
+
+Overtime work must be pre-approved by the reporting manager. Employees who work beyond their standard hours on approved projects may be eligible for overtime compensation or compensatory time off, depending on their employment grade and local labor regulations.
+
+Attendance data is reviewed monthly by HR and shared with department heads as part of workforce reporting. Repeated attendance issues are addressed through a structured counseling process before any disciplinary escalation.
+
+=== REIMBURSEMENT POLICY ===
+
+Employees can claim reimbursement for business-related travel expenses, including airfare, train tickets, local conveyance, and accommodation, provided the expenses are incurred in line with the travel policy and supported by valid bills or invoices.
+
+All reimbursement claims must be submitted through the finance portal within 30 days of incurring the expense. Claims submitted after this window may not be processed unless approved by the finance head under exceptional circumstances.
+
+Mobile and internet reimbursement is available to employees whose roles require regular remote connectivity, subject to a monthly cap defined by their grade. Original bills in the employee's name are typically required for such claims.
+
+Medical reimbursement, where applicable, covers outpatient consultations and prescribed medication up to an annual limit specified in the employee's grade-wise benefits chart. Claims must be accompanied by original prescriptions and payment receipts.
+
+Relocation reimbursement is provided to employees who are transferred to a different city or hired from a location that requires relocation, covering packing and moving costs, temporary accommodation for a defined period, and one-time travel for the employee and immediate family.
+
+Client entertainment and business meal expenses are reimbursable when pre-approved and accompanied by details of the business purpose and attendees. Personal meal expenses during regular office days are not eligible for reimbursement.
+
+Fuel and local conveyance reimbursement for field roles is calculated based on actual kilometers traveled or a fixed monthly allowance, depending on the role and the applicable policy at the employee's work location.
+
+Reimbursement claims that are found to be fraudulent, duplicated, or unsupported by valid documentation will be rejected and may result in disciplinary action against the employee, including recovery of amounts already paid.
+
+=== WORK FROM HOME POLICY ===
+
+Work from home (WFH) is permitted for eligible roles subject to manager approval, and employees are expected to remain reachable during standard working hours while working remotely, just as they would in the office.
+
+Employees intending to work from home must inform their manager and update their status on the collaboration tool at least one day in advance, except in cases of genuine emergencies such as sudden illness or family circumstances.
+
+While working from home, employees are required to maintain a stable internet connection, ensure a quiet and professional environment for calls, and remain available on company communication channels such as chat, email, and video conferencing tools.
+
+Hybrid work arrangements, where employees split their time between office and remote work, are defined at the team level based on business requirements, and any changes to the agreed schedule should be communicated to HR and the reporting manager.
+
+Employees working from home for an extended period, such as more than two consecutive weeks, may be required to submit a written request outlining the reason, which will be reviewed by HR and the department head.
+
+Data security while working remotely is the employee's responsibility. Employees must use company-approved VPN connections, avoid accessing sensitive systems over public Wi-Fi, and ensure that company devices are not shared with family members or others.
+
+Productivity and deliverables while working from home are evaluated the same way as in-office work, based on agreed goals and timelines, rather than hours logged, though attendance marking is still mandatory.
+
+Equipment such as laptops, headsets, or ergonomic accessories required for effective remote work may be provided by the company based on role requirements and availability, and must be returned upon separation from the company.
+
+=== ONBOARDING POLICY ===
+
+New employees are required to complete all pre-joining formalities, including submission of educational certificates, previous employment documents, identity proof, and background verification consent forms, before their date of joining.
+
+On the first day, new hires attend an orientation session covering company history, values, organizational structure, code of conduct, and an overview of key policies, followed by the setup of their official email and system access.
+
+A buddy or mentor is typically assigned to new employees during their first 30 days to help them settle into the team, understand workflows, and navigate internal tools and processes.
+
+The probation period for new employees is generally six months from the date of joining, during which their performance and conduct are evaluated before confirmation of employment.
+
+Background verification is conducted for all new hires and covers educational qualifications, previous employment history, and, where applicable, criminal record checks, in accordance with local regulations. Any discrepancy found during verification may lead to termination of employment.
+
+New employees are enrolled in mandatory induction training modules covering information security, workplace harassment prevention, and role-specific compliance requirements within the first two weeks of joining.
+
+Access to systems, tools, and physical office spaces is provisioned based on the employee's role and department, and any additional access requests must be raised through the IT service desk with manager approval.
+
+HR conducts periodic check-ins during the probation period, typically at 30, 60, and 90 days, to gather feedback from both the new employee and their manager and to address any onboarding concerns.
+
+=== NOTICE PERIOD POLICY ===
+
+The standard notice period for resignation is 60 days for employees at the associate and senior levels, and 90 days for employees in managerial and leadership positions, unless otherwise specified in the individual employment contract.
+
+Employees who wish to resign must submit their resignation formally through the HR portal, following which an official acceptance and last working day will be communicated by HR after discussion with the reporting manager.
+
+Buyout of the notice period, either partially or fully, may be permitted at the company's discretion, allowing the employee to leave earlier than the standard notice period by paying the equivalent salary for the unserved notice days.
+
+During the notice period, employees are expected to complete a structured knowledge transfer process, documenting ongoing work, handing over responsibilities, and training a designated successor or team member.
+
+Full and final settlement, including any pending salary, unused earned leave encashment, and reimbursement of eligible expenses, is processed within 45 days of the employee's last working day, subject to completion of the exit clearance process.
+
+Employees serving notice period are still bound by the company's code of conduct, confidentiality obligations, and non-disparagement clauses, and any violation during this period may affect their final settlement or relieving letter.
+
+In cases of termination initiated by the company, the notice period or pay in lieu of notice will be governed by the terms specified in the employment contract and applicable local labor laws.
+
+An exit interview is conducted for all departing employees to gather feedback on their overall experience, reasons for leaving, and suggestions for improvement, which HR uses to inform retention and engagement strategies.
+
+=== EMPLOYEE BENEFITS ===
+
+Employees are enrolled in a group health insurance plan that covers the employee, spouse, and up to two dependent children, with coverage typically including hospitalization, daycare procedures, and pre- and post-hospitalization expenses.
+
+A provident fund contribution is made jointly by the employer and employee as per statutory requirements, with monthly deductions reflected in the employee's payslip and contributions visible through the relevant government portal.
+
+Employees are eligible for an annual health check-up benefit, which includes a basic set of diagnostic tests conducted at empaneled hospitals or diagnostic centers, generally once every financial year.
+
+A employee assistance program (EAP) provides confidential counseling support for personal, family, or work-related stress, and is available to employees and their immediate family members at no additional cost.
+
+Meal vouchers or subsidized cafeteria facilities are provided at office locations, and employees working from designated remote locations may receive an equivalent allowance depending on company policy.
+
+Life insurance and accidental death coverage are provided to all full-time employees, with the sum assured typically linked to the employee's annual compensation and grade.
+
+Employees are entitled to learning and development benefits, including access to online learning platforms, reimbursement for approved certifications, and sponsorship for relevant conferences or workshops based on business relevance and budget approval.
+
+A retirement gratuity is paid to employees who complete a minimum of five years of continuous service with the company, calculated as per the applicable statutory formula based on the last drawn salary and years of service.
+
+Employee referral bonuses are offered when a current employee successfully refers a candidate who is hired and completes a minimum tenure, typically ranging from three to six months, with bonus amounts varying by role and level.
+
+Wellness benefits, including gym membership subsidies, yoga or meditation sessions, and periodic wellness webinars, are made available to employees as part of the company's broader focus on physical and mental well-being.
+
+=== GENERAL WORKPLACE CONDUCT ===
+
+All employees are expected to adhere to the company's code of conduct, which outlines expectations around professionalism, integrity, conflict of interest, use of company resources, and respectful behavior toward colleagues.
+
+The company maintains a zero-tolerance policy toward workplace harassment of any kind, including sexual harassment, and has a designated Internal Committee to receive and investigate complaints in a confidential and time-bound manner.
+
+Employees can raise workplace grievances through a formal grievance redressal mechanism, which ensures that concerns related to work conditions, interpersonal conflicts, or policy application are reviewed and addressed fairly.
+
+Performance appraisals are typically conducted twice a year, involving self-assessment, manager evaluation, and goal-setting discussions, with outcomes influencing compensation revisions and promotion decisions.
+
+Confidentiality of company and client information must be maintained at all times, both during employment and after separation, as outlined in the confidentiality and non-disclosure agreement signed at the time of joining.

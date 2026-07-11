@@ -1,0 +1,16 @@
+# Core fine-tuning stack
+unsloth
+unsloth_zoo
+trl
+peft
+accelerate
+bitsandbytes
+transformers
+
+# Data handling
+datasets
+pandas
+
+# Utilities
+huggingface_hub
+torch

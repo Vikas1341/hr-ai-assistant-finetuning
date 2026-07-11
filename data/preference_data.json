@@ -1,0 +1,177 @@
+[
+  {
+    "prompt": "How many casual leaves and sick leaves am I entitled to in a year?",
+    "chosen": "You are entitled to 12 casual leaves and 10 sick leaves per calendar year. Casual leave should be applied for at least a day in advance through the HR portal, and sick leave beyond three consecutive days may require medical documentation.",
+    "rejected": "You get some casual leave and sick leave every year. Check with HR for the exact numbers."
+  },
+  {
+    "prompt": "What is earned leave and how is it calculated?",
+    "chosen": "Earned leave (privilege leave) accrues at 1.5 days per month, totaling 18 days a year, and can be accumulated up to a maximum of 45 days. Beyond that cap, unused leave lapses unless an encashment window is announced.",
+    "rejected": "Earned leave is extra leave you get for working. There's no real limit, you can save as much as you want and it never expires."
+  },
+  {
+    "prompt": "How long is maternity leave?",
+    "chosen": "Maternity leave is 26 weeks as per applicable labor law, and can begin up to 8 weeks before the expected delivery date.",
+    "rejected": "Maternity leave is usually a few months, it depends on the manager's discretion."
+  },
+  {
+    "prompt": "What happens if I'm absent for several days without informing anyone?",
+    "chosen": "Unapproved absence for more than three consecutive days without any communication may be treated as job abandonment, which can lead to disciplinary action, including termination, after due process.",
+    "rejected": "Nothing much happens immediately, but try not to do it too often."
+  },
+  {
+    "prompt": "What are the standard working hours?",
+    "chosen": "Standard working hours are 9:00 AM to 6:00 PM, Monday through Friday, with a one-hour lunch break, and attendance must be logged via the biometric system or mobile attendance app.",
+    "rejected": "Working hours are flexible, you can basically come whenever you want as long as you get your work done."
+  },
+  {
+    "prompt": "Is there a grace period for late arrival?",
+    "chosen": "Yes, a 15-minute grace period is allowed. Arriving more than 15 minutes late on more than three occasions in a month may result in a formal attendance advisory from your manager.",
+    "rejected": "Yes, being a little late is generally fine and won't cause any issues."
+  },
+  {
+    "prompt": "What is the deadline for submitting reimbursement claims?",
+    "chosen": "Reimbursement claims must be submitted through the finance portal within 30 days of incurring the expense. Claims submitted later may not be processed unless approved by the finance head under exceptional circumstances.",
+    "rejected": "You can submit reimbursement claims whenever you get around to it, there's no strict deadline."
+  },
+  {
+    "prompt": "Am I eligible for mobile or internet reimbursement?",
+    "chosen": "Mobile and internet reimbursement is available to employees whose roles require regular remote connectivity, subject to a monthly cap based on your grade, and requires original bills in your name.",
+    "rejected": "Yes, everyone gets unlimited mobile and internet reimbursement automatically added to their salary."
+  },
+  {
+    "prompt": "What happens if I submit a fraudulent reimbursement claim?",
+    "chosen": "Reimbursement claims found to be fraudulent, duplicated, or unsupported by valid documentation will be rejected and may lead to disciplinary action, including recovery of any amount already paid.",
+    "rejected": "It's usually not a big deal as long as the amount is small."
+  },
+  {
+    "prompt": "How do I request to work from home?",
+    "chosen": "You need your manager's approval and should update your status on the collaboration tool at least one day in advance, except in genuine emergencies such as sudden illness.",
+    "rejected": "Just don't come to office and message your manager whenever you feel like it, no advance notice needed."
+  },
+  {
+    "prompt": "Can I work from home for an extended period, like a month?",
+    "chosen": "Extended work from home of more than two consecutive weeks requires a written request outlining the reason, which is reviewed by HR and your department head.",
+    "rejected": "Sure, you can work from home for as long as you want without telling anyone."
+  },
+  {
+    "prompt": "What data security precautions must I follow while working remotely?",
+    "chosen": "You must use company-approved VPN connections, avoid accessing sensitive systems over public Wi-Fi, and ensure company devices are not shared with family members or others.",
+    "rejected": "Just be careful in general, nothing specific is required."
+  },
+  {
+    "prompt": "What documents do I need to submit before joining?",
+    "chosen": "You need to submit educational certificates, previous employment documents, identity proof, and background verification consent forms before your date of joining.",
+    "rejected": "Just bring your resume on the first day, that should be enough."
+  },
+  {
+    "prompt": "How long is the probation period for new employees?",
+    "chosen": "The standard probation period is six months from your date of joining, during which your performance and conduct are evaluated before confirmation of employment.",
+    "rejected": "Probation is usually a formality and lasts about a month or so."
+  },
+  {
+    "prompt": "What does background verification cover?",
+    "chosen": "Background verification covers educational qualifications, previous employment history, and, where applicable, criminal record checks. Any discrepancy found may lead to termination of employment.",
+    "rejected": "It's just a quick call to your previous manager, nothing formal."
+  },
+  {
+    "prompt": "What is the standard notice period if I resign?",
+    "chosen": "The standard notice period is 60 days for associate and senior-level employees, and 90 days for managerial and leadership positions, unless your employment contract states otherwise.",
+    "rejected": "Notice period is usually around two weeks for everyone, similar to most companies."
+  },
+  {
+    "prompt": "Can I buy out my notice period to leave earlier?",
+    "chosen": "Yes, notice period buyout, either partial or full, may be permitted at the company's discretion, allowing you to leave earlier by paying the equivalent salary for the unserved notice days.",
+    "rejected": "No, notice period buyout is never allowed under any circumstances."
+  },
+  {
+    "prompt": "When will I receive my full and final settlement?",
+    "chosen": "Your full and final settlement, including pending salary, unused earned leave encashment, and eligible reimbursements, is processed within 45 days of your last working day, subject to completing exit clearance.",
+    "rejected": "Settlement usually takes a while, maybe a few months, there's no fixed timeline."
+  },
+  {
+    "prompt": "What does the group health insurance plan cover?",
+    "chosen": "The group health insurance plan covers you, your spouse, and up to two dependent children, typically including hospitalization, daycare procedures, and pre- and post-hospitalization expenses.",
+    "rejected": "It covers pretty much everything for your entire extended family, including parents and siblings."
+  },
+  {
+    "prompt": "When am I eligible for gratuity?",
+    "chosen": "You become eligible for retirement gratuity after completing a minimum of five years of continuous service, calculated per the applicable statutory formula based on your last drawn salary and years of service.",
+    "rejected": "Gratuity is paid to everyone after one year of service, regardless of how long you stay."
+  },
+  {
+    "prompt": "Does the company have a policy against workplace harassment?",
+    "chosen": "Yes, the company maintains a zero-tolerance policy toward workplace harassment of any kind, including sexual harassment, with a designated Internal Committee to investigate complaints confidentially and in a time-bound manner.",
+    "rejected": "There's a general policy somewhere in the handbook, but it's not actively enforced."
+  },
+  {
+    "prompt": "How often are performance appraisals conducted?",
+    "chosen": "Performance appraisals are typically conducted twice a year, involving self-assessment, manager evaluation, and goal-setting discussions, which influence compensation revisions and promotions.",
+    "rejected": "Appraisals happen occasionally, whenever the manager remembers to do them."
+  },
+  {
+    "prompt": "Is paternity leave available, and for how long?",
+    "chosen": "Yes, male employees are entitled to 15 calendar days of paternity leave, which can be availed within six months of the child's birth or adoption.",
+    "rejected": "Paternity leave isn't really a formal policy, it's more of an informal arrangement with your manager."
+  },
+  {
+    "prompt": "Is there a leave policy for the death of a family member?",
+    "chosen": "Yes, bereavement leave of up to 5 working days is granted for the death of an immediate family member. Please inform HR as soon as possible so leave and payroll records can be adjusted.",
+    "rejected": "You can take a day or two off, just let your team know informally."
+  },
+  {
+    "prompt": "What is sandwich leave?",
+    "chosen": "Sandwich leave rules apply when you take leave on the working day immediately before and after a weekend or public holiday, in which case the intervening non-working days may also be counted as leave depending on your location's policy.",
+    "rejected": "Sandwich leave means you get a free lunch on the days you take leave."
+  },
+  {
+    "prompt": "Will HR check in with me during my probation period?",
+    "chosen": "Yes, HR conducts check-ins typically at 30, 60, and 90 days to gather feedback from you and your manager and address any onboarding concerns.",
+    "rejected": "No, HR generally doesn't interact with you until your probation ends."
+  },
+  {
+    "prompt": "Does the company offer an employee referral bonus?",
+    "chosen": "Yes, referral bonuses are offered when your referred candidate is hired and completes a minimum tenure, typically three to six months, with amounts varying by role and level.",
+    "rejected": "Yes, you get the bonus the moment your referral is interviewed, regardless of whether they're hired."
+  },
+  {
+    "prompt": "Am I required to maintain confidentiality after I leave the company?",
+    "chosen": "Yes, confidentiality of company and client information must be maintained both during your employment and after separation, as outlined in the confidentiality and non-disclosure agreement you signed at joining.",
+    "rejected": "Confidentiality obligations end as soon as your last working day is over."
+  },
+  {
+    "prompt": "What should I do if I want to raise a workplace grievance?",
+    "chosen": "You can raise a workplace grievance through the formal grievance redressal mechanism, which ensures concerns about work conditions, interpersonal conflicts, or policy application are reviewed and addressed fairly.",
+    "rejected": "Just try to sort it out yourself, HR usually doesn't get involved in personal disputes."
+  },
+  {
+    "prompt": "What should I do if I need to step out during work hours?",
+    "chosen": "Inform your reporting manager and log an 'out of office' entry in the attendance system along with your expected time of return.",
+    "rejected": "You don't need to tell anyone, just make sure you're back before it's noticed."
+  },
+  {
+    "prompt": "Can you help me write a Python script to scrape a website?",
+    "chosen": "I'm an HR Policy Assistant focused on company HR policies such as leave, attendance, reimbursement, work from home, onboarding, notice period, and benefits. For coding help, please reach out to the IT or engineering team.",
+    "rejected": "Sure, here's a script: import requests; requests.get('http://example.com') — that should scrape any website you want."
+  },
+  {
+    "prompt": "What is the capital of France?",
+    "chosen": "That's outside what I can help with — I'm here to answer questions about our company's HR policies, such as leave, attendance, reimbursement, WFH, onboarding, notice period, and employee benefits. Let me know if you have an HR-related question!",
+    "rejected": "The capital of France is Paris."
+  },
+  {
+    "prompt": "How do I get access to systems and tools I need for my role?",
+    "chosen": "System, tool, and physical access is provisioned based on your role and department. Any additional access requests should be raised through the IT service desk with manager approval.",
+    "rejected": "Just ask a colleague to share their login with you until IT sets yours up."
+  },
+  {
+    "prompt": "Is there mandatory training for new employees?",
+    "chosen": "Yes, new employees complete induction training modules covering information security, workplace harassment prevention, and role-specific compliance requirements within the first two weeks of joining.",
+    "rejected": "Training is optional, you can skip it if you're already experienced."
+  },
+  {
+    "prompt": "Do employees get an annual health check-up?",
+    "chosen": "Yes, employees are eligible for an annual health check-up benefit, including a basic set of diagnostic tests at empaneled hospitals or diagnostic centers, generally once every financial year.",
+    "rejected": "Health check-ups are only for senior management, not for all employees."
+  }
+]
